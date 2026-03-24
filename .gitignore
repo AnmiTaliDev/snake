@@ -1,0 +1,10 @@
+build/
+.cache/
+dist/
+subprojects/raylib
+subprojects/*.wrap.log
+.DS_Store
+*.swp
+*.swo
+*~
+snake_save.dat

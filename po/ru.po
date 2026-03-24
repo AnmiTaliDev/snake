@@ -1,0 +1,111 @@
+# Russian translation for Snake
+msgid ""
+msgstr ""
+"Project-Id-Version: snake 0.1\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "SNAKE"
+msgstr "ЗМЕЙКА"
+
+msgid "PLAY"
+msgstr "ИГРАТЬ"
+
+msgid "SETTINGS"
+msgstr "НАСТРОЙКИ"
+
+msgid "QUIT"
+msgstr "ВЫХОД"
+
+msgid "BACK"
+msgstr "НАЗАД"
+
+msgid "Difficulty"
+msgstr "Сложность"
+
+msgid "Power-ups"
+msgstr "Бонусы"
+
+msgid "Theme"
+msgstr "Тема"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Cheats"
+msgstr "Читы"
+
+msgid "Wrap walls"
+msgstr "Сквозь стены"
+
+msgid "No self-crash"
+msgstr "Без самоудара"
+
+msgid "Easy"
+msgstr "Легко"
+
+msgid "Normal"
+msgstr "Нормально"
+
+msgid "Hard"
+msgstr "Сложно"
+
+msgid "ON"
+msgstr "ВКЛ"
+
+msgid "OFF"
+msgstr "ВЫКЛ"
+
+msgid "Dark"
+msgstr "Тёмная"
+
+msgid "Light"
+msgstr "Светлая"
+
+msgid "Legend:"
+msgstr "Легенда:"
+
+msgid "Point"
+msgstr "Очко"
+
+msgid "Bonus"
+msgstr "Бонус"
+
+msgid "Rotten"
+msgstr "Гниль"
+
+msgid "Speed"
+msgstr "Скорость"
+
+msgid "SCORE:"
+msgstr "СЧЁТ:"
+
+msgid "LIVES:"
+msgstr "ЖИЗНИ:"
+
+msgid "SPEED BOOST!"
+msgstr "УСКОРЕНИЕ!"
+
+msgid "GAME OVER"
+msgstr "КОНЕЦ ИГРЫ"
+
+msgid "Score:"
+msgstr "Счёт:"
+
+msgid "Best:"
+msgstr "Рекорд:"
+
+msgid "[Enter] Play again"
+msgstr "[Enter] Сыграть снова"
+
+msgid "[M] Main menu"
+msgstr "[M] Главное меню"
+
+msgid "PAUSED"
+msgstr "ПАУЗА"
+
+msgid "[Enter] Resume"
+msgstr "[Enter] Продолжить"
